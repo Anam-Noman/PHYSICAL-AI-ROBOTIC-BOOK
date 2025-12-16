@@ -1,0 +1,28 @@
+{
+  "id": "module-4-vla/week-11-13-conversational-robotics",
+  "title": "Week 11-13 - Conversational Robotics and VLA Integration",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-4-vla/week-11-13-conversational-robotics.md",
+  "sourceDirName": "module-4-vla",
+  "slug": "/module-4-vla/week-11-13-conversational-robotics",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/week-11-13-conversational-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-4-vla/week-11-13-conversational-robotics.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Week 11-13 - Conversational Robotics and VLA Integration",
+    "sidebar_position": 2
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Module 4 - Vision-Language-Action (VLA)",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/"
+  },
+  "next": {
+    "title": "Voice Command Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/voice-command-exercise"
+  }
+}

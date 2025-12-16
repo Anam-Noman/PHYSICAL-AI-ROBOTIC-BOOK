@@ -1,0 +1,17 @@
+{
+  "id": "module-3-ai-brain/exercises/vslam-exercise",
+  "title": "Visual SLAM Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-3-ai-brain/exercises/vslam-exercise.md",
+  "sourceDirName": "module-3-ai-brain/exercises",
+  "slug": "/module-3-ai-brain/exercises/vslam-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/exercises/vslam-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-3-ai-brain/exercises/vslam-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "VSLAM Exercise"
+  }
+}

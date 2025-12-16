@@ -1,0 +1,24 @@
+{
+  "id": "module-2-digital-twin/exercises/sensor-simulation-exercise",
+  "title": "Sensor Simulation Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-2-digital-twin/exercises/sensor-simulation-exercise.md",
+  "sourceDirName": "module-2-digital-twin/exercises",
+  "slug": "/module-2-digital-twin/exercises/sensor-simulation-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/sensor-simulation-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-2-digital-twin/exercises/sensor-simulation-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Unity Visualization Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/unity-visualization-exercise"
+  },
+  "next": {
+    "title": "Module 3 - The AI-Robot Brain (NVIDIA Isaac™)",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/"
+  }
+}

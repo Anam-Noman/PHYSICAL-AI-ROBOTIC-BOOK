@@ -1,0 +1,9 @@
+{
+  "label": "Module 1 Exercises",
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Exercises for Module 1: The Robotic Nervous System (ROS 2). Each exercise builds on the concepts covered in the module weeks and provides hands-on practice with ROS 2 fundamentals."
+  }
+}

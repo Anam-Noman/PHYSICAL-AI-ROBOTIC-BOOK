@@ -1,0 +1,194 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs",
+          "mainDocId": "index",
+          "docs": [
+            {
+              "id": "api-reference/index",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/api-reference/",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "assessment-tools",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "capstone-project/assessment-criteria",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/assessment-criteria",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "capstone-project/autonomous-humanoid",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "capstone-project/implementation-guide",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/implementation-guide",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "deployment",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/deployment",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "index",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/"
+            },
+            {
+              "id": "module-1-ros-nervous-system/exercises/rclpy-integration-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/rclpy-integration-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-1-ros-nervous-system/exercises/ros-nodes-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/ros-nodes-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-1-ros-nervous-system/exercises/urdf-modeling-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/urdf-modeling-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-1-ros-nervous-system/index",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-1-ros-nervous-system/week-1-introduction",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-1-introduction",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-1-ros-nervous-system/week-2-foundations",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-2-foundations",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-1-ros-nervous-system/week-3-5-ros-fundamentals",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-3-5-ros-fundamentals",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/exercises/gazebo-environment-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/gazebo-environment-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/exercises/sensor-simulation-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/sensor-simulation-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/exercises/unity-visualization-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/unity-visualization-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/index",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-2-digital-twin/week-6-7-gazebo-simulation",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/week-6-7-gazebo-simulation",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-3-ai-brain/exercises/path-planning-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/exercises/path-planning-exercise"
+            },
+            {
+              "id": "module-3-ai-brain/exercises/synthetic-data-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/exercises/synthetic-data-exercise"
+            },
+            {
+              "id": "module-3-ai-brain/exercises/vslam-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/exercises/vslam-exercise"
+            },
+            {
+              "id": "module-3-ai-brain/index",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-3-ai-brain/path-planning-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/path-planning-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-3-ai-brain/synthetic-data-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/synthetic-data-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-3-ai-brain/vslam-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/vslam-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-3-ai-brain/week-8-10-isaac-platform",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/week-8-10-isaac-platform",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-4-vla/exercises/cognitive-planning-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/cognitive-planning-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-4-vla/exercises/vla-integration-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/vla-integration-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-4-vla/exercises/voice-command-exercise",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/voice-command-exercise",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-4-vla/index",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "module-4-vla/week-11-13-conversational-robotics",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/week-11-13-conversational-robotics",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "testing-framework",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/testing-framework",
+              "sidebar": "curriculumSidebar"
+            },
+            {
+              "id": "troubleshooting",
+              "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/troubleshooting",
+              "sidebar": "curriculumSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "curriculumSidebar": {
+              "link": {
+                "path": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/",
+                "label": "Module 1: The Robotic Nervous System (ROS 2)"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

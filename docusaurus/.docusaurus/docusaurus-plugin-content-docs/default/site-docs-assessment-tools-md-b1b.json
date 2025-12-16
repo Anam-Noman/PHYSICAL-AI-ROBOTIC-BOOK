@@ -1,0 +1,24 @@
+{
+  "id": "assessment-tools",
+  "title": "Curriculum Assessment Tools",
+  "description": "Overview",
+  "source": "@site/docs/assessment-tools.md",
+  "sourceDirName": ".",
+  "slug": "/assessment-tools",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/assessment-tools.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 12,
+  "frontMatter": {
+    "title": "Curriculum Assessment Tools",
+    "sidebar_position": 12
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Troubleshooting",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/troubleshooting"
+  }
+}

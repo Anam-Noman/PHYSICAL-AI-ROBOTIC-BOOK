@@ -1,0 +1,24 @@
+{
+  "id": "module-3-ai-brain/path-planning-exercise",
+  "title": "Path Planning Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-3-ai-brain/path-planning-exercise.md",
+  "sourceDirName": "module-3-ai-brain",
+  "slug": "/module-3-ai-brain/path-planning-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/path-planning-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-3-ai-brain/path-planning-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "VSLAM Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/vslam-exercise"
+  },
+  "next": {
+    "title": "Synthetic Data Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/synthetic-data-exercise"
+  }
+}

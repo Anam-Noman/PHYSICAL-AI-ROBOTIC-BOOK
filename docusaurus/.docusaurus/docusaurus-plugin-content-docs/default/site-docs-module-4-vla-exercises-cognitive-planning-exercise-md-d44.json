@@ -1,0 +1,24 @@
+{
+  "id": "module-4-vla/exercises/cognitive-planning-exercise",
+  "title": "Cognitive Planning Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-4-vla/exercises/cognitive-planning-exercise.md",
+  "sourceDirName": "module-4-vla/exercises",
+  "slug": "/module-4-vla/exercises/cognitive-planning-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/cognitive-planning-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-4-vla/exercises/cognitive-planning-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Voice Command Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/voice-command-exercise"
+  },
+  "next": {
+    "title": "VLA Integration Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/vla-integration-exercise"
+  }
+}

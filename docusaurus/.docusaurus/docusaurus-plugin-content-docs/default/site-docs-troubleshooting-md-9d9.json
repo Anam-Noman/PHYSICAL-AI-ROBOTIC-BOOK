@@ -1,0 +1,26 @@
+{
+  "id": "troubleshooting",
+  "title": "Troubleshooting Guide",
+  "description": "Common Issues and Solutions",
+  "source": "@site/docs/troubleshooting.md",
+  "sourceDirName": ".",
+  "slug": "/troubleshooting",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/troubleshooting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/troubleshooting.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Troubleshooting"
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Deployment",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/deployment"
+  },
+  "next": {
+    "title": "Curriculum Assessment Tools",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools"
+  }
+}

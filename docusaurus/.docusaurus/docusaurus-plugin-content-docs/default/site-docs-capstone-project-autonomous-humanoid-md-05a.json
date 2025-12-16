@@ -1,0 +1,28 @@
+{
+  "id": "capstone-project/autonomous-humanoid",
+  "title": "Capstone Project - Autonomous Humanoid",
+  "description": "Overview",
+  "source": "@site/docs/capstone-project/autonomous-humanoid.md",
+  "sourceDirName": "capstone-project",
+  "slug": "/capstone-project/autonomous-humanoid",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/capstone-project/autonomous-humanoid.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Capstone Project - Autonomous Humanoid",
+    "sidebar_position": 1
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "VLA Integration Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/vla-integration-exercise"
+  },
+  "next": {
+    "title": "Capstone Project - Autonomous Humanoid",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid"
+  }
+}

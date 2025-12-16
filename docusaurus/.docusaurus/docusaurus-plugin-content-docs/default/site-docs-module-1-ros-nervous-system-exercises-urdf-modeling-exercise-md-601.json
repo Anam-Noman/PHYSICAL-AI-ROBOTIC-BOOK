@@ -1,0 +1,28 @@
+{
+  "id": "module-1-ros-nervous-system/exercises/urdf-modeling-exercise",
+  "title": "URDF Modeling Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-1-ros-nervous-system/exercises/urdf-modeling-exercise.md",
+  "sourceDirName": "module-1-ros-nervous-system/exercises",
+  "slug": "/module-1-ros-nervous-system/exercises/urdf-modeling-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/urdf-modeling-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-1-ros-nervous-system/exercises/urdf-modeling-exercise.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "title": "URDF Modeling Exercise",
+    "sidebar_position": 6
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "ROS Nodes Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/ros-nodes-exercise"
+  },
+  "next": {
+    "title": "rclpy Integration Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/rclpy-integration-exercise"
+  }
+}

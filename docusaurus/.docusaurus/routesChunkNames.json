@@ -1,0 +1,158 @@
+{
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs-dee": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "b24009ed"
+    }
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs-381": {
+    "__comp": "a7bd4aaa",
+    "version": "935f2afb"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs-061": {
+    "__comp": "a94703ab"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/-6c6": {
+    "__comp": "17896441",
+    "content": "c377a04b"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/api-reference/-1c2": {
+    "__comp": "17896441",
+    "content": "f2da1fd8"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools-b49": {
+    "__comp": "17896441",
+    "content": "b1b97042"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/assessment-criteria-89d": {
+    "__comp": "17896441",
+    "content": "0b5e882a"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid-704": {
+    "__comp": "17896441",
+    "content": "05a86417"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/implementation-guide-6d9": {
+    "__comp": "17896441",
+    "content": "ee9520bc"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/deployment-72d": {
+    "__comp": "17896441",
+    "content": "a3713279"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/-cd8": {
+    "__comp": "17896441",
+    "content": "f6fb692f"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/rclpy-integration-exercise-6eb": {
+    "__comp": "17896441",
+    "content": "29b03fa2"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/ros-nodes-exercise-900": {
+    "__comp": "17896441",
+    "content": "35255f58"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/urdf-modeling-exercise-e34": {
+    "__comp": "17896441",
+    "content": "6019183b"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-1-introduction-8d4": {
+    "__comp": "17896441",
+    "content": "cdb12f4d"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-2-foundations-527": {
+    "__comp": "17896441",
+    "content": "4e91caef"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-3-5-ros-fundamentals-b5f": {
+    "__comp": "17896441",
+    "content": "aee19602"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/-b72": {
+    "__comp": "17896441",
+    "content": "8113467f"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/gazebo-environment-exercise-394": {
+    "__comp": "17896441",
+    "content": "cd351a13"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/sensor-simulation-exercise-7da": {
+    "__comp": "17896441",
+    "content": "782c85cd"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/unity-visualization-exercise-448": {
+    "__comp": "17896441",
+    "content": "adcb8dc5"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/week-6-7-gazebo-simulation-ad2": {
+    "__comp": "17896441",
+    "content": "1e29e601"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/-136": {
+    "__comp": "17896441",
+    "content": "e1cc05d4"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/exercises/path-planning-exercise-99a": {
+    "__comp": "17896441",
+    "content": "1323d3e3"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/exercises/synthetic-data-exercise-903": {
+    "__comp": "17896441",
+    "content": "75e3bab1"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/exercises/vslam-exercise-f76": {
+    "__comp": "17896441",
+    "content": "3095e024"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/path-planning-exercise-f06": {
+    "__comp": "17896441",
+    "content": "3e27033b"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/synthetic-data-exercise-0a0": {
+    "__comp": "17896441",
+    "content": "564d9ba1"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/vslam-exercise-16e": {
+    "__comp": "17896441",
+    "content": "eb1e8374"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/week-8-10-isaac-platform-684": {
+    "__comp": "17896441",
+    "content": "8f2cc5bb"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/-a92": {
+    "__comp": "17896441",
+    "content": "4a90598f"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/cognitive-planning-exercise-f82": {
+    "__comp": "17896441",
+    "content": "d444db11"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/vla-integration-exercise-713": {
+    "__comp": "17896441",
+    "content": "d77489da"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/voice-command-exercise-f1d": {
+    "__comp": "17896441",
+    "content": "5f1de4ba"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/week-11-13-conversational-robotics-157": {
+    "__comp": "17896441",
+    "content": "f7922346"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/testing-framework-006": {
+    "__comp": "17896441",
+    "content": "b3f36072"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/docs/troubleshooting-258": {
+    "__comp": "17896441",
+    "content": "9d9f8394"
+  },
+  "/PHYSICAL-AI-ROBOTIC-BOOK/-6d5": {
+    "__comp": "c4f5d8e4",
+    "__context": {
+      "plugin": "baa09014"
+    },
+    "config": "5e9f5e1a"
+  }
+}

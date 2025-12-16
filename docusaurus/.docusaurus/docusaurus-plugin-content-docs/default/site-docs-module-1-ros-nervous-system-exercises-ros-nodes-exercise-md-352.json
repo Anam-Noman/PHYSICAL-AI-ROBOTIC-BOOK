@@ -1,0 +1,28 @@
+{
+  "id": "module-1-ros-nervous-system/exercises/ros-nodes-exercise",
+  "title": "ROS Nodes Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-1-ros-nervous-system/exercises/ros-nodes-exercise.md",
+  "sourceDirName": "module-1-ros-nervous-system/exercises",
+  "slug": "/module-1-ros-nervous-system/exercises/ros-nodes-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/ros-nodes-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-1-ros-nervous-system/exercises/ros-nodes-exercise.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "title": "ROS Nodes Exercise",
+    "sidebar_position": 5
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Week 3-5 - ROS 2 Fundamentals Deep Dive",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-3-5-ros-fundamentals"
+  },
+  "next": {
+    "title": "URDF Modeling Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/urdf-modeling-exercise"
+  }
+}

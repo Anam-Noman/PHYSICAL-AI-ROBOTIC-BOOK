@@ -1,0 +1,9 @@
+{
+  "label": "Module 2 Exercises",
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Exercises for Module 2: The Digital Twin (Gazebo & Unity). Each exercise builds on the concepts covered in the module weeks and provides hands-on practice with simulation environments."
+  }
+}

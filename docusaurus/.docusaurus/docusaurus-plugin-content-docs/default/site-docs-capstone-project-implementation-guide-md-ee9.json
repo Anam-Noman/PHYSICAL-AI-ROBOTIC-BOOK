@@ -1,0 +1,28 @@
+{
+  "id": "capstone-project/implementation-guide",
+  "title": "Capstone Project Implementation Guide",
+  "description": "Overview",
+  "source": "@site/docs/capstone-project/implementation-guide.md",
+  "sourceDirName": "capstone-project",
+  "slug": "/capstone-project/implementation-guide",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/implementation-guide",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/capstone-project/implementation-guide.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Capstone Project Implementation Guide",
+    "sidebar_position": 2
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Capstone Project - Autonomous Humanoid",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid"
+  },
+  "next": {
+    "title": "Capstone Project Assessment Criteria",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/assessment-criteria"
+  }
+}

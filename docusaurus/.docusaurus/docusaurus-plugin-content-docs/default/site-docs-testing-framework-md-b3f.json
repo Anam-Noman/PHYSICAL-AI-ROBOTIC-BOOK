@@ -1,0 +1,28 @@
+{
+  "id": "testing-framework",
+  "title": "Testing Framework",
+  "description": "Overview",
+  "source": "@site/docs/testing-framework.md",
+  "sourceDirName": ".",
+  "slug": "/testing-framework",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/testing-framework",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/testing-framework.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 11,
+  "frontMatter": {
+    "title": "Testing Framework",
+    "sidebar_position": 11
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "API Reference",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/api-reference/"
+  },
+  "next": {
+    "title": "Deployment",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/deployment"
+  }
+}

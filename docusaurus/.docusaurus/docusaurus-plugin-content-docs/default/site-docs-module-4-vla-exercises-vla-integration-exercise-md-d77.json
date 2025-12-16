@@ -1,0 +1,24 @@
+{
+  "id": "module-4-vla/exercises/vla-integration-exercise",
+  "title": "VLA Integration Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-4-vla/exercises/vla-integration-exercise.md",
+  "sourceDirName": "module-4-vla/exercises",
+  "slug": "/module-4-vla/exercises/vla-integration-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/vla-integration-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-4-vla/exercises/vla-integration-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Cognitive Planning Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/exercises/cognitive-planning-exercise"
+  },
+  "next": {
+    "title": "Capstone Project - Autonomous Humanoid",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid"
+  }
+}

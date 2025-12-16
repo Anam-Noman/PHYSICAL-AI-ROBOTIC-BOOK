@@ -1,0 +1,24 @@
+{
+  "id": "module-1-ros-nervous-system/index",
+  "title": "Module 1 - The Robotic Nervous System (ROS 2)",
+  "description": "Overview",
+  "source": "@site/docs/module-1-ros-nervous-system/index.md",
+  "sourceDirName": "module-1-ros-nervous-system",
+  "slug": "/module-1-ros-nervous-system/",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-1-ros-nervous-system/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Module 1 - The Robotic Nervous System (ROS 2)",
+    "sidebar_position": 1
+  },
+  "sidebar": "curriculumSidebar",
+  "next": {
+    "title": "Week 1 - Introduction to Physical AI and ROS 2",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-1-introduction"
+  }
+}

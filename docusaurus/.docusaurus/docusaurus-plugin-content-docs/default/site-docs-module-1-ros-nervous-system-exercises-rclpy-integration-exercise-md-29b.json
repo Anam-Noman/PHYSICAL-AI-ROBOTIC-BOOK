@@ -1,0 +1,28 @@
+{
+  "id": "module-1-ros-nervous-system/exercises/rclpy-integration-exercise",
+  "title": "rclpy Integration Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-1-ros-nervous-system/exercises/rclpy-integration-exercise.md",
+  "sourceDirName": "module-1-ros-nervous-system/exercises",
+  "slug": "/module-1-ros-nervous-system/exercises/rclpy-integration-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/rclpy-integration-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-1-ros-nervous-system/exercises/rclpy-integration-exercise.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "title": "rclpy Integration Exercise",
+    "sidebar_position": 7
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "URDF Modeling Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/urdf-modeling-exercise"
+  },
+  "next": {
+    "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/"
+  }
+}

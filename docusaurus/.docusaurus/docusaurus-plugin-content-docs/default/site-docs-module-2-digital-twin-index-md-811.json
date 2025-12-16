@@ -1,0 +1,28 @@
+{
+  "id": "module-2-digital-twin/index",
+  "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+  "description": "Overview",
+  "source": "@site/docs/module-2-digital-twin/index.md",
+  "sourceDirName": "module-2-digital-twin",
+  "slug": "/module-2-digital-twin/",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-2-digital-twin/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+    "sidebar_position": 1
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "rclpy Integration Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/exercises/rclpy-integration-exercise"
+  },
+  "next": {
+    "title": "Week 6-7 - Gazebo Simulation Fundamentals",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/week-6-7-gazebo-simulation"
+  }
+}

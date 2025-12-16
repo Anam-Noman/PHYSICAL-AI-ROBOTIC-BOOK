@@ -1,0 +1,28 @@
+{
+  "id": "module-1-ros-nervous-system/week-1-introduction",
+  "title": "Week 1 - Introduction to Physical AI and ROS 2",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-1-ros-nervous-system/week-1-introduction.md",
+  "sourceDirName": "module-1-ros-nervous-system",
+  "slug": "/module-1-ros-nervous-system/week-1-introduction",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-1-introduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-1-ros-nervous-system/week-1-introduction.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Week 1 - Introduction to Physical AI and ROS 2",
+    "sidebar_position": 2
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Module 1 - The Robotic Nervous System (ROS 2)",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/"
+  },
+  "next": {
+    "title": "Week 2 - ROS 2 Foundations",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-2-foundations"
+  }
+}

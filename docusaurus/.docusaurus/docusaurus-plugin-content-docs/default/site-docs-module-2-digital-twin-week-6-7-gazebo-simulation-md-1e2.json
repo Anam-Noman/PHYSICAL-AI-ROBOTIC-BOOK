@@ -1,0 +1,28 @@
+{
+  "id": "module-2-digital-twin/week-6-7-gazebo-simulation",
+  "title": "Week 6-7 - Gazebo Simulation Fundamentals",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-2-digital-twin/week-6-7-gazebo-simulation.md",
+  "sourceDirName": "module-2-digital-twin",
+  "slug": "/module-2-digital-twin/week-6-7-gazebo-simulation",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/week-6-7-gazebo-simulation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-2-digital-twin/week-6-7-gazebo-simulation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Week 6-7 - Gazebo Simulation Fundamentals",
+    "sidebar_position": 2
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Module 2 - The Digital Twin (Gazebo & Unity)",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/"
+  },
+  "next": {
+    "title": "Gazebo Environment Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/gazebo-environment-exercise"
+  }
+}

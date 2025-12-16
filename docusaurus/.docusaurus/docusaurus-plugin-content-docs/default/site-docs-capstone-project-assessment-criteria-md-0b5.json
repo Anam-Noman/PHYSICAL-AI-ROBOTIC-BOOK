@@ -1,0 +1,28 @@
+{
+  "id": "capstone-project/assessment-criteria",
+  "title": "Capstone Project Assessment Criteria",
+  "description": "Overview",
+  "source": "@site/docs/capstone-project/assessment-criteria.md",
+  "sourceDirName": "capstone-project",
+  "slug": "/capstone-project/assessment-criteria",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/assessment-criteria",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/capstone-project/assessment-criteria.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Capstone Project Assessment Criteria",
+    "sidebar_position": 3
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Capstone Project Implementation Guide",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/implementation-guide"
+  },
+  "next": {
+    "title": "API Reference",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/api-reference/"
+  }
+}

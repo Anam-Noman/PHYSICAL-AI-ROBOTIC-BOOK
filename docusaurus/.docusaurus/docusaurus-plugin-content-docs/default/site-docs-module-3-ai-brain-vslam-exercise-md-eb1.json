@@ -1,0 +1,24 @@
+{
+  "id": "module-3-ai-brain/vslam-exercise",
+  "title": "VSLAM Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-3-ai-brain/vslam-exercise.md",
+  "sourceDirName": "module-3-ai-brain",
+  "slug": "/module-3-ai-brain/vslam-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/vslam-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-3-ai-brain/vslam-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Week 8-10 - NVIDIA Isaac Platform and AI Perception",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/week-8-10-isaac-platform"
+  },
+  "next": {
+    "title": "Path Planning Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/path-planning-exercise"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-1-ros-nervous-system/week-2-foundations",
+  "title": "Week 2 - ROS 2 Foundations",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-1-ros-nervous-system/week-2-foundations.md",
+  "sourceDirName": "module-1-ros-nervous-system",
+  "slug": "/module-1-ros-nervous-system/week-2-foundations",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-2-foundations",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-1-ros-nervous-system/week-2-foundations.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Week 2 - ROS 2 Foundations",
+    "sidebar_position": 3
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Week 1 - Introduction to Physical AI and ROS 2",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-1-introduction"
+  },
+  "next": {
+    "title": "Week 3-5 - ROS 2 Fundamentals Deep Dive",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-3-5-ros-fundamentals"
+  }
+}

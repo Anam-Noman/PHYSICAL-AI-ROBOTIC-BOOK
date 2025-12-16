@@ -1,0 +1,644 @@
+# Robot Control API - OpenAPI Specification
+# For the Physical AI & Humanoid Robotics Curriculum
+
+openapi: 3.0.0
+info:
+  title: Physical AI Robot Control API
+  description: API for controlling humanoid robots in simulation and potentially on real hardware
+  version: 1.0.0
+  contact:
+    name: Physical AI Curriculum Team
+    email: curriculum@physical-ai.org
+
+servers:
+  - url: http://localhost:8080
+    description: Local simulation server
+  - url: https://robot-api.physical-ai.org
+    description: Production robot API server
+
+paths:
+  /robots:
+    get:
+      summary: List available robots
+      description: Retrieve a list of all robots currently connected to the system
+      responses:
+        '200':
+          description: A list of robots
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Robot'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+    
+    post:
+      summary: Register a new robot
+      description: Register a new robot with the system
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RobotRegistration'
+      responses:
+        '201':
+          description: Robot successfully registered
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Robot'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /robots/{robotId}:
+    get:
+      summary: Get robot details
+      description: Retrieve detailed information about a specific robot
+      parameters:
+        - name: robotId
+          in: path
+          required: true
+          description: ID of the robot to retrieve
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Robot details
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Robot'
+        '404':
+          $ref: '#/components/responses/NotFoundError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+    
+    put:
+      summary: Update robot configuration
+      description: Update configuration parameters for a specific robot
+      parameters:
+        - name: robotId
+          in: path
+          required: true
+          description: ID of the robot to update
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RobotConfig'
+      responses:
+        '200':
+          description: Robot configuration updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Robot'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+        '404':
+          $ref: '#/components/responses/NotFoundError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+    
+    delete:
+      summary: Unregister robot
+      description: Unregister a robot from the system
+      parameters:
+        - name: robotId
+          in: path
+          required: true
+          description: ID of the robot to unregister
+          schema:
+            type: string
+      responses:
+        '204':
+          description: Robot successfully unregistered
+        '404':
+          $ref: '#/components/responses/NotFoundError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /robots/{robotId}/control:
+    post:
+      summary: Send control command to robot
+      description: Send a high-level control command to the robot
+      parameters:
+        - name: robotId
+          in: path
+          required: true
+          description: ID of the robot to control
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ControlCommand'
+      responses:
+        '200':
+          description: Command accepted and processed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommandResponse'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+        '404':
+          $ref: '#/components/responses/NotFoundError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+        '422':
+          description: Command rejected due to robot state or safety constraints
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CommandRejection'
+
+  /robots/{robotId}/navigation:
+    post:
+      summary: Send navigation goal
+      description: Send a navigation goal for the robot to reach
+      parameters:
+        - name: robotId
+          in: path
+          required: true
+          description: ID of the robot to navigate
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/NavigationGoal'
+      responses:
+        '200':
+          description: Navigation goal accepted
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/NavigationResponse'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+        '404':
+          $ref: '#/components/responses/NotFoundError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /robots/{robotId}/sensors:
+    get:
+      summary: Get current sensor readings
+      description: Retrieve current readings from all robot sensors
+      parameters:
+        - name: robotId
+          in: path
+          required: true
+          description: ID of the robot whose sensors to read
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Current sensor readings
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SensorReadings'
+        '404':
+          $ref: '#/components/responses/NotFoundError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+  /robots/{robotId}/voice-command:
+    post:
+      summary: Send voice command to robot
+      description: Send a voice command to trigger VLA (Vision-Language-Action) processing
+      parameters:
+        - name: robotId
+          in: path
+          required: true
+          description: ID of the robot to receive the voice command
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/VoiceCommand'
+      responses:
+        '200':
+          description: Voice command processed successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/VoiceCommandResponse'
+        '400':
+          $ref: '#/components/responses/InvalidRequest'
+        '404':
+          $ref: '#/components/responses/NotFoundError'
+        '401':
+          $ref: '#/components/responses/UnauthorizedError'
+
+components:
+  schemas:
+    Robot:
+      type: object
+      required:
+        - id
+        - name
+        - status
+        - type
+      properties:
+        id:
+          type: string
+          description: Unique identifier for the robot
+          example: "robot_001"
+        name:
+          type: string
+          description: Human-readable name for the robot
+          example: "Atlas Robot"
+        status:
+          type: string
+          description: Current operational status
+          enum: [idle, navigating, manipulating, waiting, error, charging]
+          example: "idle"
+        type:
+          type: string
+          description: Type of robot (simulation or hardware)
+          enum: [simulated, hardware]
+          example: "simulated"
+        model_path:
+          type: string
+          description: Path to the robot's URDF/SDF model
+          example: "/models/humanoid.urdf"
+        connected:
+          type: boolean
+          description: Whether the robot is currently connected
+          example: true
+        position:
+          $ref: '#/components/schemas/Position'
+        battery_level:
+          type: number
+          description: Battery level as percentage (0-100)
+          minimum: 0
+          maximum: 100
+          example: 85.5
+        last_updated:
+          type: string
+          format: date-time
+          description: Timestamp of last status update
+          example: "2023-10-20T14:30:00Z"
+
+    RobotRegistration:
+      type: object
+      required:
+        - name
+        - type
+        - model_path
+      properties:
+        name:
+          type: string
+          description: Human-readable name for the robot
+          example: "Atlas Robot"
+        type:
+          type: string
+          description: Type of robot (simulation or hardware)
+          enum: [simulated, hardware]
+          example: "simulated"
+        model_path:
+          type: string
+          description: Path to the robot's URDF/SDF model
+          example: "/models/humanoid.urdf"
+        environment:
+          type: string
+          description: Simulation environment if applicable
+          example: "gazebo"
+
+    RobotConfig:
+      type: object
+      properties:
+        name:
+          type: string
+          description: Human-readable name for the robot
+          example: "Atlas Robot Updated"
+        max_velocity:
+          type: number
+          description: Maximum velocity for robot movement
+          example: 1.5
+        safety_margin:
+          type: number
+          description: Safety margin for navigation (in meters)
+          example: 0.5
+        operational_mode:
+          type: string
+          description: Operational mode of the robot
+          enum: [normal, cautious, aggressive]
+          example: "normal"
+
+    ControlCommand:
+      type: object
+      required:
+        - command_type
+      properties:
+        command_type:
+          type: string
+          description: Type of control command
+          enum: [move_to, stop, grip, release, speak, custom]
+          example: "move_to"
+        target_position:
+          $ref: '#/components/schemas/Position'
+        parameters:
+          type: object
+          description: Additional parameters for the command
+          additionalProperties: true
+
+    Position:
+      type: object
+      required:
+        - x
+        - y
+        - z
+      properties:
+        x:
+          type: number
+          description: X coordinate in meters
+          example: 1.5
+        y:
+          type: number
+          description: Y coordinate in meters
+          example: 2.0
+        z:
+          type: number
+          description: Z coordinate in meters
+          example: 0.0
+        orientation:
+          type: object
+          description: Orientation as quaternion
+          properties:
+            x:
+              type: number
+              example: 0.0
+            y:
+              type: number
+              example: 0.0
+            z:
+              type: number
+              example: 0.0
+            w:
+              type: number
+              example: 1.0
+
+    CommandResponse:
+      type: object
+      required:
+        - success
+        - command_id
+      properties:
+        success:
+          type: boolean
+          description: Whether the command was successful
+          example: true
+        command_id:
+          type: string
+          description: Unique identifier for the executed command
+          example: "cmd_001"
+        message:
+          type: string
+          description: Additional information about command execution
+          example: "Move command executed successfully"
+        estimated_completion:
+          type: string
+          format: date-time
+          description: Estimated time of command completion
+          example: "2023-10-20T14:32:00Z"
+
+    CommandRejection:
+      type: object
+      required:
+        - error
+        - reason
+      properties:
+        error:
+          type: string
+          description: Error code
+          example: "SAFETY_VIOLATION"
+        reason:
+          type: string
+          description: Description of why the command was rejected
+          example: "Navigation goal too close to obstacle"
+
+    NavigationGoal:
+      type: object
+      required:
+        - target_position
+      properties:
+        target_position:
+          $ref: '#/components/schemas/Position'
+        planner_type:
+          type: string
+          description: Type of path planner to use
+          enum: [navfn, global_planner, teb_local_planner]
+          example: "teb_local_planner"
+        tolerance:
+          type: number
+          description: Tolerance for reaching the goal (in meters)
+          example: 0.5
+
+    NavigationResponse:
+      type: object
+      required:
+        - success
+        - path
+      properties:
+        success:
+          type: boolean
+          description: Whether the navigation goal was accepted
+          example: true
+        path:
+          type: array
+          description: Planned path as a sequence of positions
+          items:
+            $ref: '#/components/schemas/Position'
+        estimated_duration:
+          type: number
+          description: Estimated time to reach goal (in seconds)
+          example: 45.5
+
+    SensorReadings:
+      type: object
+      properties:
+        timestamp:
+          type: string
+          format: date-time
+          description: Time when readings were taken
+          example: "2023-10-20T14:30:00Z"
+        lidar:
+          type: array
+          description: LiDAR distance readings (in meters)
+          items:
+            type: number
+          example: [1.2, 1.3, 1.1, 2.5, 1.8]
+        camera:
+          type: object
+          description: Camera data
+          properties:
+            image_base64:
+              type: string
+              description: Base64 encoded image
+            width:
+              type: number
+              description: Image width in pixels
+            height:
+              type: number
+              description: Image height in pixels
+        imu:
+          type: object
+          description: IMU data
+          properties:
+            orientation:
+              type: object
+              description: Orientation as quaternion
+              properties:
+                x: number
+                y: number
+                z: number
+                w: number
+            angular_velocity:
+              type: object
+              description: Angular velocity in rad/s
+              properties:
+                x: number
+                y: number
+                z: number
+            linear_acceleration:
+              type: object
+              description: Linear acceleration in m/s²
+              properties:
+                x: number
+                y: number
+                z: number
+        joint_states:
+          type: object
+          description: Current joint positions and efforts
+          additionalProperties:
+            type: object
+            properties:
+              position:
+                type: number
+                description: Joint position in radians
+              velocity:
+                type: number
+                description: Joint velocity in rad/s
+              effort:
+                type: number
+                description: Joint effort in N⋅m
+
+    VoiceCommand:
+      type: object
+      required:
+        - audio_base64
+        - language
+      properties:
+        audio_base64:
+          type: string
+          description: Base64 encoded audio data
+          example: "SGVsbG8sIHJvYm90"
+        language:
+          type: string
+          description: Language code (e.g., en-US, es-ES)
+          example: "en-US"
+        context:
+          type: string
+          description: Context for the command to help disambiguate
+          example: "household_assistant"
+
+    VoiceCommandResponse:
+      type: object
+      required:
+        - success
+      properties:
+        success:
+          type: boolean
+          description: Whether the voice command was processed successfully
+          example: true
+        transcription:
+          type: string
+          description: Transcribed text from the voice command
+          example: "Please go to the kitchen and bring me the red mug"
+        intent:
+          type: string
+          description: Interpreted intent from the command
+          example: "fetch_object"
+        action_sequence:
+          type: array
+          description: Sequence of actions to execute
+          items:
+            type: object
+            required:
+              - action
+            properties:
+              action:
+                type: string
+                description: Action to perform
+                example: "navigate_to_location"
+              parameters:
+                type: object
+                description: Parameters for the action
+                additionalProperties: true
+        confidence:
+          type: number
+          description: Confidence level in the interpretation (0-1)
+          example: 0.92
+
+  responses:
+    UnauthorizedError:
+      description: Access token is missing or invalid
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    InvalidRequest:
+      description: Request body or parameters are invalid
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    NotFoundError:
+      description: The specified robot was not found
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+security:
+  - bearerAuth: []
+
+tags:
+  - name: robots
+    description: Operations related to robot management
+  - name: control
+    description: Operations for controlling robots
+  - name: sensors
+    description: Operations for accessing sensor data
+  - name: navigation
+    description: Operations for robot navigation
+  - name: voice
+    description: Operations for voice command processing
+
+externalDocs:
+  description: Physical AI & Humanoid Robotics Curriculum Documentation
+  url: https://physical-ai-curriculum.org/docs

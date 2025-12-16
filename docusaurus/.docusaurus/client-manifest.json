@@ -1,0 +1,573 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "05a86417": [
+      523
+    ],
+    "0b5e882a": [
+      968
+    ],
+    "1323d3e3": [
+      729
+    ],
+    "1e29e601": [
+      126
+    ],
+    "29b03fa2": [
+      860
+    ],
+    "3095e024": [
+      945
+    ],
+    "35255f58": [
+      306
+    ],
+    "3e27033b": [
+      450
+    ],
+    "4a90598f": [
+      601
+    ],
+    "4e91caef": [
+      257
+    ],
+    "564d9ba1": [
+      913
+    ],
+    "5e95c892": [
+      647
+    ],
+    "5f1de4ba": [
+      173
+    ],
+    "6019183b": [
+      167
+    ],
+    "75e3bab1": [
+      947
+    ],
+    "782c85cd": [
+      439
+    ],
+    "8113467f": [
+      131
+    ],
+    "8f2cc5bb": [
+      904
+    ],
+    "935f2afb": [
+      581
+    ],
+    "9d9f8394": [
+      13
+    ],
+    "a3713279": [
+      588
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "adcb8dc5": [
+      967
+    ],
+    "aee19602": [
+      548
+    ],
+    "b1b97042": [
+      380
+    ],
+    "b24009ed": [
+      133
+    ],
+    "b3f36072": [
+      102
+    ],
+    "baa09014": [
+      619
+    ],
+    "c377a04b": [
+      742
+    ],
+    "c4f5d8e4": [
+      869,
+      634
+    ],
+    "cd351a13": [
+      488
+    ],
+    "cdb12f4d": [
+      765
+    ],
+    "d444db11": [
+      831
+    ],
+    "d77489da": [
+      985
+    ],
+    "e1cc05d4": [
+      374
+    ],
+    "eb1e8374": [
+      350
+    ],
+    "ee9520bc": [
+      748
+    ],
+    "f2da1fd8": [
+      211
+    ],
+    "f6fb692f": [
+      620
+    ],
+    "f7922346": [
+      0
+    ],
+    "styles": [
+      48,
+      354,
+      401,
+      634,
+      792,
+      869
+    ]
+  },
+  "assets": {
+    "0": {
+      "js": [
+        {
+          "file": "assets/js/f7922346.4ed56f6c.js",
+          "hash": "07266d475eba9763",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/f7922346.4ed56f6c.js"
+        }
+      ]
+    },
+    "13": {
+      "js": [
+        {
+          "file": "assets/js/9d9f8394.a7d3a9b2.js",
+          "hash": "7778e5ad932e5f5a",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/9d9f8394.a7d3a9b2.js"
+        }
+      ]
+    },
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.44bfafa6.js",
+          "hash": "3a0db0827e2e75d3",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/a94703ab.44bfafa6.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.a1fa7291.js",
+          "hash": "bae5e5d212a01211",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/a7bd4aaa.a1fa7291.js"
+        }
+      ]
+    },
+    "102": {
+      "js": [
+        {
+          "file": "assets/js/b3f36072.9a9fea4d.js",
+          "hash": "deb48a8abb12b31c",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/b3f36072.9a9fea4d.js"
+        }
+      ]
+    },
+    "126": {
+      "js": [
+        {
+          "file": "assets/js/1e29e601.4eacb115.js",
+          "hash": "bb49ff87cac90a53",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/1e29e601.4eacb115.js"
+        }
+      ]
+    },
+    "131": {
+      "js": [
+        {
+          "file": "assets/js/8113467f.b5bea51e.js",
+          "hash": "9614f92a50706969",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/8113467f.b5bea51e.js"
+        }
+      ]
+    },
+    "133": {
+      "js": [
+        {
+          "file": "assets/js/b24009ed.03b32553.js",
+          "hash": "9ad4ce3626f68fc2",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/b24009ed.03b32553.js"
+        }
+      ]
+    },
+    "167": {
+      "js": [
+        {
+          "file": "assets/js/6019183b.4130f158.js",
+          "hash": "3a8964fc599b6b6f",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/6019183b.4130f158.js"
+        }
+      ]
+    },
+    "173": {
+      "js": [
+        {
+          "file": "assets/js/5f1de4ba.63ec1a9d.js",
+          "hash": "38e5d670ece0c995",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/5f1de4ba.63ec1a9d.js"
+        }
+      ]
+    },
+    "211": {
+      "js": [
+        {
+          "file": "assets/js/f2da1fd8.6a844fb8.js",
+          "hash": "e872004fd5150065",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/f2da1fd8.6a844fb8.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.f72aefef.js",
+          "hash": "a882bf1c0ab999b0",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/237.f72aefef.js"
+        }
+      ]
+    },
+    "257": {
+      "js": [
+        {
+          "file": "assets/js/4e91caef.c4378f67.js",
+          "hash": "e873c650454b27c9",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/4e91caef.c4378f67.js"
+        }
+      ]
+    },
+    "306": {
+      "js": [
+        {
+          "file": "assets/js/35255f58.55df577e.js",
+          "hash": "e15b504d488d7522",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/35255f58.55df577e.js"
+        }
+      ]
+    },
+    "350": {
+      "js": [
+        {
+          "file": "assets/js/eb1e8374.2ea61eab.js",
+          "hash": "98939a32c2658d49",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/eb1e8374.2ea61eab.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.f25a0c27.js",
+          "hash": "96ef403fe4e8a9d5",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/runtime~main.f25a0c27.js"
+        }
+      ]
+    },
+    "374": {
+      "js": [
+        {
+          "file": "assets/js/e1cc05d4.fd5b56bc.js",
+          "hash": "67cb4648a032473d",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/e1cc05d4.fd5b56bc.js"
+        }
+      ]
+    },
+    "380": {
+      "js": [
+        {
+          "file": "assets/js/b1b97042.53565201.js",
+          "hash": "178116e8190e4045",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/b1b97042.53565201.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.f3aac9bb.js",
+          "hash": "0006730a3ba2c229",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/17896441.f3aac9bb.js"
+        }
+      ]
+    },
+    "439": {
+      "js": [
+        {
+          "file": "assets/js/782c85cd.0ae639c1.js",
+          "hash": "bfde06298d82f2b9",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/782c85cd.0ae639c1.js"
+        }
+      ]
+    },
+    "450": {
+      "js": [
+        {
+          "file": "assets/js/3e27033b.ac5180af.js",
+          "hash": "21899f529150edf9",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/3e27033b.ac5180af.js"
+        }
+      ]
+    },
+    "488": {
+      "js": [
+        {
+          "file": "assets/js/cd351a13.0b245a54.js",
+          "hash": "6d1412ef1794d0ae",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/cd351a13.0b245a54.js"
+        }
+      ]
+    },
+    "523": {
+      "js": [
+        {
+          "file": "assets/js/05a86417.912aa4e5.js",
+          "hash": "970c6203c6c06483",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/05a86417.912aa4e5.js"
+        }
+      ]
+    },
+    "548": {
+      "js": [
+        {
+          "file": "assets/js/aee19602.47cf25b2.js",
+          "hash": "a60b057b11acd858",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/aee19602.47cf25b2.js"
+        }
+      ]
+    },
+    "581": {
+      "js": [
+        {
+          "file": "assets/js/935f2afb.c0710453.js",
+          "hash": "1e44a1aa5067a702",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/935f2afb.c0710453.js"
+        }
+      ]
+    },
+    "588": {
+      "js": [
+        {
+          "file": "assets/js/a3713279.7b32a87c.js",
+          "hash": "6183bb1d906b1e63",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/a3713279.7b32a87c.js"
+        }
+      ]
+    },
+    "601": {
+      "js": [
+        {
+          "file": "assets/js/4a90598f.e2b76996.js",
+          "hash": "9255c0f0b2f7872d",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/4a90598f.e2b76996.js"
+        }
+      ]
+    },
+    "619": {
+      "js": [
+        {
+          "file": "assets/js/baa09014.33b895dd.js",
+          "hash": "c64751fc20fb43af",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/baa09014.33b895dd.js"
+        }
+      ]
+    },
+    "620": {
+      "js": [
+        {
+          "file": "assets/js/f6fb692f.1b663d1a.js",
+          "hash": "8cd169e283f2a543",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/f6fb692f.1b663d1a.js"
+        }
+      ]
+    },
+    "634": {
+      "js": [
+        {
+          "file": "assets/js/c4f5d8e4.fce7bbdf.js",
+          "hash": "d9b3c3048b19f030",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/c4f5d8e4.fce7bbdf.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.39d496bd.js",
+          "hash": "c6325360e13963c1",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/5e95c892.39d496bd.js"
+        }
+      ]
+    },
+    "729": {
+      "js": [
+        {
+          "file": "assets/js/1323d3e3.88c66284.js",
+          "hash": "65c8ecc5fa8bc3ac",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/1323d3e3.88c66284.js"
+        }
+      ]
+    },
+    "742": {
+      "js": [
+        {
+          "file": "assets/js/c377a04b.3c3fd8f0.js",
+          "hash": "ee63eda008cf1ada",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/c377a04b.3c3fd8f0.js"
+        }
+      ]
+    },
+    "748": {
+      "js": [
+        {
+          "file": "assets/js/ee9520bc.6eb9fe6c.js",
+          "hash": "1e41f597f5cf19ad",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/ee9520bc.6eb9fe6c.js"
+        }
+      ]
+    },
+    "765": {
+      "js": [
+        {
+          "file": "assets/js/cdb12f4d.004ea972.js",
+          "hash": "19708256d0d28bdc",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/cdb12f4d.004ea972.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.c4cadffc.js",
+          "hash": "3c767b7714b01fd3",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/main.c4cadffc.js"
+        }
+      ]
+    },
+    "831": {
+      "js": [
+        {
+          "file": "assets/js/d444db11.f96746ac.js",
+          "hash": "c42c698b9e8bde1d",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/d444db11.f96746ac.js"
+        }
+      ]
+    },
+    "860": {
+      "js": [
+        {
+          "file": "assets/js/29b03fa2.417c1dad.js",
+          "hash": "b85c775e665281ad",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/29b03fa2.417c1dad.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.d7a577b8.css",
+          "hash": "70eb1b413ae1e7e4",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/css/styles.d7a577b8.css"
+        }
+      ]
+    },
+    "904": {
+      "js": [
+        {
+          "file": "assets/js/8f2cc5bb.6b513ffb.js",
+          "hash": "5333ac3b4900fe24",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/8f2cc5bb.6b513ffb.js"
+        }
+      ]
+    },
+    "913": {
+      "js": [
+        {
+          "file": "assets/js/564d9ba1.c377c2ae.js",
+          "hash": "f3626764cb6814d7",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/564d9ba1.c377c2ae.js"
+        }
+      ]
+    },
+    "945": {
+      "js": [
+        {
+          "file": "assets/js/3095e024.4529a53b.js",
+          "hash": "926da2fe306c621c",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/3095e024.4529a53b.js"
+        }
+      ]
+    },
+    "947": {
+      "js": [
+        {
+          "file": "assets/js/75e3bab1.9ca72744.js",
+          "hash": "c18afd99000fe35f",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/75e3bab1.9ca72744.js"
+        }
+      ]
+    },
+    "967": {
+      "js": [
+        {
+          "file": "assets/js/adcb8dc5.b8605585.js",
+          "hash": "b5e0ea27e8f535a2",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/adcb8dc5.b8605585.js"
+        }
+      ]
+    },
+    "968": {
+      "js": [
+        {
+          "file": "assets/js/0b5e882a.2d01cc22.js",
+          "hash": "21f7a0043e8c2358",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/0b5e882a.2d01cc22.js"
+        }
+      ]
+    },
+    "985": {
+      "js": [
+        {
+          "file": "assets/js/d77489da.bf008b7a.js",
+          "hash": "5b68d5f7ab191a05",
+          "publicPath": "/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/d77489da.bf008b7a.js"
+        }
+      ]
+    }
+  }
+}

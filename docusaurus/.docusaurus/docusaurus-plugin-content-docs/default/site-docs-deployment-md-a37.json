@@ -1,0 +1,26 @@
+{
+  "id": "deployment",
+  "title": "Deployment",
+  "description": "Objective",
+  "source": "@site/docs/deployment.md",
+  "sourceDirName": ".",
+  "slug": "/deployment",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/deployment",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/deployment.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Deployment"
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Testing Framework",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/testing-framework"
+  },
+  "next": {
+    "title": "Troubleshooting",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/troubleshooting"
+  }
+}

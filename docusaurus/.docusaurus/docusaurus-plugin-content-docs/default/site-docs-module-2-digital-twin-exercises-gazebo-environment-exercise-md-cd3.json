@@ -1,0 +1,24 @@
+{
+  "id": "module-2-digital-twin/exercises/gazebo-environment-exercise",
+  "title": "Gazebo Environment Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-2-digital-twin/exercises/gazebo-environment-exercise.md",
+  "sourceDirName": "module-2-digital-twin/exercises",
+  "slug": "/module-2-digital-twin/exercises/gazebo-environment-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/gazebo-environment-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-2-digital-twin/exercises/gazebo-environment-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Week 6-7 - Gazebo Simulation Fundamentals",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/week-6-7-gazebo-simulation"
+  },
+  "next": {
+    "title": "Unity Visualization Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/unity-visualization-exercise"
+  }
+}

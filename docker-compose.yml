@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  ros-dev:
+    build: .
+    container_name: physical-ai-ros-dev
+    privileged: true
+    environment:
+      - DISPLAY=${DISPLAY:-}
+      - QT_X11_NO_MITSHM=1
+    volumes:
+      - .:/workspace:cached
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - /dev/dri:/dev/dri  # For GPU access
+    network_mode: host
+    stdin_open: true
+    tty: true
+    command: >
+      bash -c "
+        source /opt/ros/humble/setup.bash &&
+        source /workspace/ros-workspaces/install/setup.bash &&
+        bash
+      "

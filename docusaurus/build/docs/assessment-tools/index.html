@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-assessment-tools" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.1.0">
+<title data-rh="true">Curriculum Assessment Tools | Physical AI &amp; Humanoid Robotics Curriculum</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://anam-noman.github.io/PHYSICAL-AI-ROBOTIC-BOOK/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://anam-noman.github.io/PHYSICAL-AI-ROBOTIC-BOOK/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://anam-noman.github.io/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Curriculum Assessment Tools | Physical AI &amp; Humanoid Robotics Curriculum"><meta data-rh="true" name="description" content="Overview"><meta data-rh="true" property="og:description" content="Overview"><link data-rh="true" rel="icon" href="/PHYSICAL-AI-ROBOTIC-BOOK/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://anam-noman.github.io/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools"><link data-rh="true" rel="alternate" href="https://anam-noman.github.io/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools" hreflang="en"><link data-rh="true" rel="alternate" href="https://anam-noman.github.io/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools" hreflang="x-default"><link rel="stylesheet" href="/PHYSICAL-AI-ROBOTIC-BOOK/assets/css/styles.d7a577b8.css">
+<script src="/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/runtime~main.f25a0c27.js" defer="defer"></script>
+<script src="/PHYSICAL-AI-ROBOTIC-BOOK/assets/js/main.c4cadffc.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<script>!function(){function t(t){document.documentElement.setAttribute("data-theme",t)}var e=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return localStorage.getItem("theme")}catch(t){}}();t(null!==e?e:"light")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="navbar navbar--fixed-top"><div class="navbar__inner"><div class="navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/PHYSICAL-AI-ROBOTIC-BOOK/"><div class="navbar__logo"><img src="/PHYSICAL-AI-ROBOTIC-BOOK/img/logo.svg" alt="Humanroid Logo" class="themedComponent_mlkZ themedComponent--light_NVdE" height="32" width="32"><img src="/PHYSICAL-AI-ROBOTIC-BOOK/img/logo.svg" alt="Humanroid Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU" height="32" width="32"></div><b class="navbar__title text--truncate">Physical AI &amp; Humanoid Robotic Book</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/">Modules</a></div><div class="navbar__items navbar__items--right"><a href="https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="Switch between dark and light mode (currently light mode)" aria-label="Switch between dark and light mode (currently light mode)" aria-live="polite"><svg viewBox="0 0 24 24" width="24" height="24" class="lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" class="darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/">Module 1: The Robotic Nervous System (ROS 2)</a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--sublist-caret" aria-expanded="false" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system/week-1-introduction">Module 1: The Robotic Nervous System (ROS 2)</a></div></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/">Module 2: The Digital Twin (Gazebo &amp; Unity)</a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--sublist-caret" aria-expanded="false" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/week-6-7-gazebo-simulation">Module 2: The Digital Twin (Gazebo &amp; Unity)</a></div></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/">Module 3: The AI-Robot Brain (NVIDIA Isaac™)</a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--sublist-caret" aria-expanded="false" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain/week-8-10-isaac-platform">Module 3: The AI-Robot Brain (NVIDIA Isaac™)</a></div></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/">Module 4: Vision-Language-Action (VLA)</a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--sublist-caret" aria-expanded="false" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla/week-11-13-conversational-robotics">Module 4: Vision-Language-Action (VLA)</a></div></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid">Capstone Project: Autonomous Humanoid</a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--sublist-caret" aria-expanded="false" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/autonomous-humanoid">Capstone Project: Autonomous Humanoid</a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" aria-expanded="true" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/api-reference/">Reference and Tools</a></div><ul style="display:block;overflow:visible;height:auto" class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/api-reference/">API Reference</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/testing-framework">Testing Framework</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/deployment">Deployment</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/troubleshooting">Troubleshooting</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/assessment-tools">Curriculum Assessment Tools</a></li></ul></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs" itemscope="" itemtype="https://schema.org/BreadcrumbList"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/PHYSICAL-AI-ROBOTIC-BOOK/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Reference and Tools</span><meta itemprop="position" content="1"></li><li itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem" class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link" itemprop="name">Curriculum Assessment Tools</span><meta itemprop="position" content="2"></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><h1>Curriculum Assessment Tools</h1>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="overview">Overview<a href="#overview" class="hash-link" aria-label="Direct link to Overview" title="Direct link to Overview">​</a></h2>
+<p>This document provides assessment tools for educators implementing the Physical AI &amp; Humanoid Robotics curriculum. These tools help evaluate student progress, understanding, and competency across all four modules and the capstone project.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="assessment-philosophy">Assessment Philosophy<a href="#assessment-philosophy" class="hash-link" aria-label="Direct link to Assessment Philosophy" title="Direct link to Assessment Philosophy">​</a></h2>
+<p>The curriculum employs competency-based assessment focusing on:</p>
+<ul>
+<li>Practical implementation skills</li>
+<li>Theoretical understanding</li>
+<li>Integration abilities</li>
+<li>Safety awareness</li>
+<li>Professional practices</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="module-by-module-assessment-tools">Module-by-Module Assessment Tools<a href="#module-by-module-assessment-tools" class="hash-link" aria-label="Direct link to Module-by-Module Assessment Tools" title="Direct link to Module-by-Module Assessment Tools">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-1-the-robotic-nervous-system-ros-2---assessment-rubric">Module 1: The Robotic Nervous System (ROS 2) - Assessment Rubric<a href="#module-1-the-robotic-nervous-system-ros-2---assessment-rubric" class="hash-link" aria-label="Direct link to Module 1: The Robotic Nervous System (ROS 2) - Assessment Rubric" title="Direct link to Module 1: The Robotic Nervous System (ROS 2) - Assessment Rubric">​</a></h3>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="learning-objective-assessment">Learning Objective Assessment<a href="#learning-objective-assessment" class="hash-link" aria-label="Direct link to Learning Objective Assessment" title="Direct link to Learning Objective Assessment">​</a></h4>
+<p><strong>LO1.1: Understanding of ROS 2 Architecture</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student can explain the difference between ROS 1 and ROS 2</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student can identify key components of ROS 2 architecture (nodes, topics, services, actions)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates understanding of ROS 2 middleware (DDS)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student can configure ROS 2 environments and networks</li>
+</ul>
+<p><strong>LO1.2: Node Creation and Communication</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student creates functional ROS 2 nodes in both C++ and Python</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student implements publisher/subscriber communication correctly</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student uses services and actions appropriately</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates proper error handling in nodes</li>
+</ul>
+<p><strong>LO1.3: URDF and Robot Modeling</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student creates valid URDF models with proper kinematic chains</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student includes appropriate visual, collision, and inertial properties</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates understanding of joint types and limits</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student validates URDF models using appropriate tools</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-2-the-digital-twin-gazebo--unity---assessment-rubric">Module 2: The Digital Twin (Gazebo &amp; Unity) - Assessment Rubric<a href="#module-2-the-digital-twin-gazebo--unity---assessment-rubric" class="hash-link" aria-label="Direct link to Module 2: The Digital Twin (Gazebo &amp; Unity) - Assessment Rubric" title="Direct link to Module 2: The Digital Twin (Gazebo &amp; Unity) - Assessment Rubric">​</a></h3>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="learning-objective-assessment-1">Learning Objective Assessment<a href="#learning-objective-assessment-1" class="hash-link" aria-label="Direct link to Learning Objective Assessment" title="Direct link to Learning Objective Assessment">​</a></h4>
+<p><strong>LO2.1: Gazebo Simulation Environment Creation</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student creates realistic environments with appropriate physics</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student configures environmental parameters (gravity, friction, etc.)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student adds objects with appropriate collision and visual properties</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student validates simulation physics against real-world expectations</li>
+</ul>
+<p><strong>LO2.2: Sensor Simulation in Gazebo</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student adds appropriate sensor models to robot (LiDAR, camera, IMU)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student configures sensor parameters realistically</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student validates sensor output quality and accuracy</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student connects sensor data to ROS 2 topics correctly</li>
+</ul>
+<p><strong>LO2.3: Unity Integration</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student imports robot models into Unity with correct proportions</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student establishes ROS-Unity communication bridge</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student synchronizes robot state between Gazebo and Unity</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student creates intuitive visualization interface</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-3-the-ai-robot-brain-nvidia-isaac---assessment-rubric">Module 3: The AI-Robot Brain (NVIDIA Isaac™) - Assessment Rubric<a href="#module-3-the-ai-robot-brain-nvidia-isaac---assessment-rubric" class="hash-link" aria-label="Direct link to Module 3: The AI-Robot Brain (NVIDIA Isaac™) - Assessment Rubric" title="Direct link to Module 3: The AI-Robot Brain (NVIDIA Isaac™) - Assessment Rubric">​</a></h3>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="learning-objective-assessment-2">Learning Objective Assessment<a href="#learning-objective-assessment-2" class="hash-link" aria-label="Direct link to Learning Objective Assessment" title="Direct link to Learning Objective Assessment">​</a></h4>
+<p><strong>LO3.1: VSLAM Implementation</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student implements working VSLAM pipeline in ROS 2</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates mapping accuracy in various environments</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student shows understanding of visual feature detection and tracking</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student validates localization accuracy against ground truth</li>
+</ul>
+<p><strong>LO3.2: Navigation with Nav2</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student configures Nav2 for humanoid-specific navigation</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates path planning with obstacle avoidance</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student tunes navigation parameters for optimal performance</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student implements recovery behaviors appropriately</li>
+</ul>
+<p><strong>LO3.3: Isaac ROS Integration</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student installs and configures Isaac ROS packages</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student implements perception pipelines using Isaac tools</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates GPU acceleration benefits</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student creates synthetic data generation pipeline</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-4-vision-language-action-vla---assessment-rubric">Module 4: Vision-Language-Action (VLA) - Assessment Rubric<a href="#module-4-vision-language-action-vla---assessment-rubric" class="hash-link" aria-label="Direct link to Module 4: Vision-Language-Action (VLA) - Assessment Rubric" title="Direct link to Module 4: Vision-Language-Action (VLA) - Assessment Rubric">​</a></h3>
+<h4 class="anchor anchorWithStickyNavbar_LWe7" id="learning-objective-assessment-3">Learning Objective Assessment<a href="#learning-objective-assessment-3" class="hash-link" aria-label="Direct link to Learning Objective Assessment" title="Direct link to Learning Objective Assessment">​</a></h4>
+<p><strong>LO4.1: Voice Command Processing</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student implements working voice recognition system</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student validates voice commands before execution</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student handles ambiguous or unclear commands appropriately</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates real-time voice processing capabilities</li>
+</ul>
+<p><strong>LO4.2: Cognitive Planning</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student implements LLM-based cognitive planning</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student translates natural language to robot action sequences</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates plan validation and safety checking</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student shows understanding of context-aware planning</li>
+</ul>
+<p><strong>LO4.3: VLA Integration</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student integrates vision, language, and action systems</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student creates multimodal interaction system</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student implements conversation management</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student demonstrates complete VLA pipeline operation</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="capstone-project-assessment-rubric">Capstone Project Assessment Rubric<a href="#capstone-project-assessment-rubric" class="hash-link" aria-label="Direct link to Capstone Project Assessment Rubric" title="Direct link to Capstone Project Assessment Rubric">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="technical-achievement-40">Technical Achievement (40%)<a href="#technical-achievement-40" class="hash-link" aria-label="Direct link to Technical Achievement (40%)" title="Direct link to Technical Achievement (40%)">​</a></h3>
+<p><strong>System Integration (15%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->All modules integrated into cohesive system (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Real-time performance maintained across modules (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Module-to-module communication functions correctly (0-5 points)</li>
+</ul>
+<p><strong>AI Capabilities (15%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->VLA system processes and responds to voice commands (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Navigation system operates in complex environments (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Perception system enables task completion (0-5 points)</li>
+</ul>
+<p><strong>Implementation Quality (10%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Code quality and documentation (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Error handling and recovery mechanisms (0-5 points)</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="safety-and-reliability-25">Safety and Reliability (25%)<a href="#safety-and-reliability-25" class="hash-link" aria-label="Direct link to Safety and Reliability (25%)" title="Direct link to Safety and Reliability (25%)">​</a></h3>
+<p><strong>Safety Systems (15%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Emergency stop functionality (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Collision avoidance systems (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Safe operation validation (0-5 points)</li>
+</ul>
+<p><strong>Reliability (10%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->System runs without crashes during extended operation (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Error recovery and graceful degradation (0-5 points)</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="demonstration-20">Demonstration (20%)<a href="#demonstration-20" class="hash-link" aria-label="Direct link to Demonstration (20%)" title="Direct link to Demonstration (20%)">​</a></h3>
+<p><strong>Task Completion (10%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Successfully completes demonstration tasks (0-10 points)</li>
+</ul>
+<p><strong>System Understanding (10%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student explains system design and implementation (0-5 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student answers technical questions (0-5 points)</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="documentation-15">Documentation (15%)<a href="#documentation-15" class="hash-link" aria-label="Direct link to Documentation (15%)" title="Direct link to Documentation (15%)">​</a></h3>
+<p><strong>Technical Documentation (8%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->System architecture documented (0-4 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Component interfaces specified (0-4 points)</li>
+</ul>
+<p><strong>User Documentation (7%)</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Installation and setup instructions (0-3 points)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Operation guide provided (0-4 points)</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="formative-assessment-tools">Formative Assessment Tools<a href="#formative-assessment-tools" class="hash-link" aria-label="Direct link to Formative Assessment Tools" title="Direct link to Formative Assessment Tools">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="weekly-check-ins">Weekly Check-ins<a href="#weekly-check-ins" class="hash-link" aria-label="Direct link to Weekly Check-ins" title="Direct link to Weekly Check-ins">​</a></h3>
+<p>Use this template for module progress evaluation:</p>
+<p><strong>Week of [DATE] - Student: [NAME]</strong></p>
+<p>Module: _______________
+Current Focus: _______________</p>
+<p>Progress Indicators:</p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student completing practice exercises</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student asking appropriate questions</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student debugging effectively</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Student documenting work appropriately</li>
+</ul>
+<p>Challenges Identified:</p>
+<hr>
+<hr>
+<p>Support Needed:</p>
+<hr>
+<hr>
+<p>Next Steps:</p>
+<hr>
+<hr>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="peer-review-worksheet">Peer Review Worksheet<a href="#peer-review-worksheet" class="hash-link" aria-label="Direct link to Peer Review Worksheet" title="Direct link to Peer Review Worksheet">​</a></h3>
+<p>For collaborative learning and code review:</p>
+<p><strong>Review of [STUDENT NAME]&#x27;s Work</strong></p>
+<p>Project: [PROJECT NAME]
+Date: [DATE]</p>
+<p><strong>Code Quality Review:</strong></p>
+<ul>
+<li>Is the code well-structured and organized? [Yes/No/NA]</li>
+<li>Are appropriate comments included? [Yes/No/NA]</li>
+<li>Does the code follow ROS 2 best practices? [Yes/No/NA]</li>
+<li>Are error handling mechanisms in place? [Yes/No/NA]</li>
+</ul>
+<p><strong>Functionality Review:</strong></p>
+<ul>
+<li>Does the system meet specified requirements? [Yes/No/NA]</li>
+<li>Are there any noticeable bugs or issues? [Yes/No/NA]</li>
+<li>What works particularly well? _______________</li>
+<li>What could be improved? _______________</li>
+</ul>
+<p><strong>Feedback:</strong>
+Positive feedback: _______________
+Constructive suggestions: _______________</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="summative-assessment-tools">Summative Assessment Tools<a href="#summative-assessment-tools" class="hash-link" aria-label="Direct link to Summative Assessment Tools" title="Direct link to Summative Assessment Tools">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="final-exam-template">Final Exam Template<a href="#final-exam-template" class="hash-link" aria-label="Direct link to Final Exam Template" title="Direct link to Final Exam Template">​</a></h3>
+<p><strong>Physical AI &amp; Humanoid Robotics - Final Examination</strong></p>
+<p><strong>Instructions:</strong> This exam evaluates your understanding of the complete curriculum. Answer all questions thoroughly.</p>
+<p><strong>Part 1: Conceptual Understanding (40 points)</strong></p>
+<ol>
+<li>Explain how the four modules of this curriculum integrate to create an autonomous humanoid system. (10 points)</li>
+<li>Describe the key differences between simulation-based development and real-robot deployment, and how to bridge the sim-to-real gap. (10 points)</li>
+<li>Discuss the safety considerations that must be addressed when deploying autonomous humanoid robots. (10 points)</li>
+<li>Explain how VLA (Vision-Language-Action) systems enhance human-robot interaction compared to traditional control interfaces. (10 points)</li>
+</ol>
+<p><strong>Part 2: System Design (30 points)</strong>
+5. Design a system architecture for a humanoid robot that can navigate a complex environment to retrieve an object based on voice commands. Include major components, their interactions, and data flow. (30 points)</p>
+<p><strong>Part 3: Problem-Solving (30 points)</strong>
+6. A student&#x27;s VSLAM system consistently loses tracking in featureless environments (long corridors, blank walls). Propose solutions and explain the trade-offs of each. (15 points)
+7. The navigation system fails to handle dynamic obstacles (people, moving objects) during demonstrations. Design a solution that addresses this issue. (15 points)</p>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="portfolio-assessment">Portfolio Assessment<a href="#portfolio-assessment" class="hash-link" aria-label="Direct link to Portfolio Assessment" title="Direct link to Portfolio Assessment">​</a></h3>
+<p>Students compile a portfolio demonstrating their learning journey:</p>
+<p><strong>Portfolio Components Checklist:</strong></p>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->ROS 2 node implementations with documentation</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->URDF models with validation results</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Gazebo simulation environments with performance metrics</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Navigation system configurations and parameter tuning logs</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->VLA pipeline implementation with example interactions</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Integration project code and demonstration video</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Reflection essays on learning experiences</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Troubleshooting logs showing problem-solving skills</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="continuous-improvement-tools">Continuous Improvement Tools<a href="#continuous-improvement-tools" class="hash-link" aria-label="Direct link to Continuous Improvement Tools" title="Direct link to Continuous Improvement Tools">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="curriculum-evaluation-survey">Curriculum Evaluation Survey<a href="#curriculum-evaluation-survey" class="hash-link" aria-label="Direct link to Curriculum Evaluation Survey" title="Direct link to Curriculum Evaluation Survey">​</a></h3>
+<p><strong>For Students:</strong></p>
+<ol>
+<li>
+<p>Rate your confidence level in each module (1-5 scale):</p>
+<ul>
+<li>Module 1: ROS 2 Fundamentals</li>
+<li>Module 2: Simulation and Digital Twins</li>
+<li>Module 3: AI Perception and Navigation</li>
+<li>Module 4: VLA Systems</li>
+</ul>
+</li>
+<li>
+<p>What aspects of the curriculum were most valuable for your learning?</p>
+</li>
+<li>
+<p>What components were confusing or needed more explanation?</p>
+</li>
+<li>
+<p>How well did the curriculum prepare you for the capstone project?</p>
+</li>
+<li>
+<p>Additional comments or suggestions:</p>
+</li>
+</ol>
+<p><strong>For Educators:</strong></p>
+<ol>
+<li>
+<p>Which modules had the highest student success rates?</p>
+</li>
+<li>
+<p>Which concepts did students struggle with most?</p>
+</li>
+<li>
+<p>What lab/assignment modifications improved outcomes?</p>
+</li>
+<li>
+<p>How effective were the assessment tools?</p>
+</li>
+<li>
+<p>What resources were most/least helpful?</p>
+</li>
+</ol>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="assessment-timeline">Assessment Timeline<a href="#assessment-timeline" class="hash-link" aria-label="Direct link to Assessment Timeline" title="Direct link to Assessment Timeline">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-1-weeks-1-5">Module 1 (Weeks 1-5)<a href="#module-1-weeks-1-5" class="hash-link" aria-label="Direct link to Module 1 (Weeks 1-5)" title="Direct link to Module 1 (Weeks 1-5)">​</a></h3>
+<ul>
+<li>Weekly formative assessments</li>
+<li>Mid-module peer review</li>
+<li>End-module practical exam</li>
+<li>Integration exercise</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-2-weeks-6-7">Module 2 (Weeks 6-7)<a href="#module-2-weeks-6-7" class="hash-link" aria-label="Direct link to Module 2 (Weeks 6-7)" title="Direct link to Module 2 (Weeks 6-7)">​</a></h3>
+<ul>
+<li>Environment creation assessment</li>
+<li>Simulation validation task</li>
+<li>Unity integration demonstration</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-3-weeks-8-10">Module 3 (Weeks 8-10)<a href="#module-3-weeks-8-10" class="hash-link" aria-label="Direct link to Module 3 (Weeks 8-10)" title="Direct link to Module 3 (Weeks 8-10)">​</a></h3>
+<ul>
+<li>VSLAM implementation validation</li>
+<li>Navigation system demonstration</li>
+<li>Isaac integration assessment</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="module-4-weeks-11-13">Module 4 (Weeks 11-13)<a href="#module-4-weeks-11-13" class="hash-link" aria-label="Direct link to Module 4 (Weeks 11-13)" title="Direct link to Module 4 (Weeks 11-13)">​</a></h3>
+<ul>
+<li>VLA pipeline demonstration</li>
+<li>Voice command processing test</li>
+<li>Multimodal integration assessment</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="capstone-weeks-14-16">Capstone (Weeks 14-16)<a href="#capstone-weeks-14-16" class="hash-link" aria-label="Direct link to Capstone (Weeks 14-16)" title="Direct link to Capstone (Weeks 14-16)">​</a></h3>
+<ul>
+<li>System integration assessment</li>
+<li>Live demonstration</li>
+<li>Technical interview</li>
+<li>Final portfolio review</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="grading-scale">Grading Scale<a href="#grading-scale" class="hash-link" aria-label="Direct link to Grading Scale" title="Direct link to Grading Scale">​</a></h2>
+<ul>
+<li><strong>A (90-100%)</strong>: Exceeds all learning objectives with sophisticated understanding</li>
+<li><strong>B (80-89%)</strong>: Meets all learning objectives with good understanding</li>
+<li><strong>C (70-79%)</strong>: Meets core learning objectives with adequate understanding</li>
+<li><strong>D (60-69%)</strong>: Meets minimum learning objectives with basic understanding</li>
+<li><strong>F (0-59%)</strong>: Does not meet minimum learning objectives</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="accommodations">Accommodations<a href="#accommodations" class="hash-link" aria-label="Direct link to Accommodations" title="Direct link to Accommodations">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="technical-issues">Technical Issues<a href="#technical-issues" class="hash-link" aria-label="Direct link to Technical Issues" title="Direct link to Technical Issues">​</a></h3>
+<ul>
+<li>Alternative assessment methods for students with hardware limitations</li>
+<li>Extended deadlines for students with documented technical challenges</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="learning-differences">Learning Differences<a href="#learning-differences" class="hash-link" aria-label="Direct link to Learning Differences" title="Direct link to Learning Differences">​</a></h3>
+<ul>
+<li>Alternative demonstration methods (oral presentation vs. written)</li>
+<li>Extended time for assessment completion</li>
+<li>Additional mentoring support</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="quality-assurance">Quality Assurance<a href="#quality-assurance" class="hash-link" aria-label="Direct link to Quality Assurance" title="Direct link to Quality Assurance">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="assessment-validation">Assessment Validation<a href="#assessment-validation" class="hash-link" aria-label="Direct link to Assessment Validation" title="Direct link to Assessment Validation">​</a></h3>
+<ul>
+<li>Inter-rater reliability checks among evaluators</li>
+<li>Regular review of assessment tools for validity and reliability</li>
+<li>Student feedback integration into assessment design</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="continuous-monitoring">Continuous Monitoring<a href="#continuous-monitoring" class="hash-link" aria-label="Direct link to Continuous Monitoring" title="Direct link to Continuous Monitoring">​</a></h3>
+<ul>
+<li>Regular analysis of assessment data to identify curriculum improvements</li>
+<li>Tracking of student performance across different groups and time periods</li>
+<li>Periodic curriculum review based on assessment outcomes</li>
+</ul>
+<p>This assessment framework ensures comprehensive evaluation of student learning while providing valuable feedback for curriculum improvement.</p></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="theme-doc-footer-edit-meta-row row"><div class="col"><a href="https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/assessment-tools.md" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_vwxv"></div></div></footer></article><nav class="pagination-nav docusaurus-mt-lg" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/troubleshooting"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Troubleshooting</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#overview" class="table-of-contents__link toc-highlight">Overview</a></li><li><a href="#assessment-philosophy" class="table-of-contents__link toc-highlight">Assessment Philosophy</a></li><li><a href="#module-by-module-assessment-tools" class="table-of-contents__link toc-highlight">Module-by-Module Assessment Tools</a><ul><li><a href="#module-1-the-robotic-nervous-system-ros-2---assessment-rubric" class="table-of-contents__link toc-highlight">Module 1: The Robotic Nervous System (ROS 2) - Assessment Rubric</a></li><li><a href="#module-2-the-digital-twin-gazebo--unity---assessment-rubric" class="table-of-contents__link toc-highlight">Module 2: The Digital Twin (Gazebo &amp; Unity) - Assessment Rubric</a></li><li><a href="#module-3-the-ai-robot-brain-nvidia-isaac---assessment-rubric" class="table-of-contents__link toc-highlight">Module 3: The AI-Robot Brain (NVIDIA Isaac™) - Assessment Rubric</a></li><li><a href="#module-4-vision-language-action-vla---assessment-rubric" class="table-of-contents__link toc-highlight">Module 4: Vision-Language-Action (VLA) - Assessment Rubric</a></li></ul></li><li><a href="#capstone-project-assessment-rubric" class="table-of-contents__link toc-highlight">Capstone Project Assessment Rubric</a><ul><li><a href="#technical-achievement-40" class="table-of-contents__link toc-highlight">Technical Achievement (40%)</a></li><li><a href="#safety-and-reliability-25" class="table-of-contents__link toc-highlight">Safety and Reliability (25%)</a></li><li><a href="#demonstration-20" class="table-of-contents__link toc-highlight">Demonstration (20%)</a></li><li><a href="#documentation-15" class="table-of-contents__link toc-highlight">Documentation (15%)</a></li></ul></li><li><a href="#formative-assessment-tools" class="table-of-contents__link toc-highlight">Formative Assessment Tools</a><ul><li><a href="#weekly-check-ins" class="table-of-contents__link toc-highlight">Weekly Check-ins</a></li><li><a href="#peer-review-worksheet" class="table-of-contents__link toc-highlight">Peer Review Worksheet</a></li></ul></li><li><a href="#summative-assessment-tools" class="table-of-contents__link toc-highlight">Summative Assessment Tools</a><ul><li><a href="#final-exam-template" class="table-of-contents__link toc-highlight">Final Exam Template</a></li><li><a href="#portfolio-assessment" class="table-of-contents__link toc-highlight">Portfolio Assessment</a></li></ul></li><li><a href="#continuous-improvement-tools" class="table-of-contents__link toc-highlight">Continuous Improvement Tools</a><ul><li><a href="#curriculum-evaluation-survey" class="table-of-contents__link toc-highlight">Curriculum Evaluation Survey</a></li></ul></li><li><a href="#assessment-timeline" class="table-of-contents__link toc-highlight">Assessment Timeline</a><ul><li><a href="#module-1-weeks-1-5" class="table-of-contents__link toc-highlight">Module 1 (Weeks 1-5)</a></li><li><a href="#module-2-weeks-6-7" class="table-of-contents__link toc-highlight">Module 2 (Weeks 6-7)</a></li><li><a href="#module-3-weeks-8-10" class="table-of-contents__link toc-highlight">Module 3 (Weeks 8-10)</a></li><li><a href="#module-4-weeks-11-13" class="table-of-contents__link toc-highlight">Module 4 (Weeks 11-13)</a></li><li><a href="#capstone-weeks-14-16" class="table-of-contents__link toc-highlight">Capstone (Weeks 14-16)</a></li></ul></li><li><a href="#grading-scale" class="table-of-contents__link toc-highlight">Grading Scale</a></li><li><a href="#accommodations" class="table-of-contents__link toc-highlight">Accommodations</a><ul><li><a href="#technical-issues" class="table-of-contents__link toc-highlight">Technical Issues</a></li><li><a href="#learning-differences" class="table-of-contents__link toc-highlight">Learning Differences</a></li></ul></li><li><a href="#quality-assurance" class="table-of-contents__link toc-highlight">Quality Assurance</a><ul><li><a href="#assessment-validation" class="table-of-contents__link toc-highlight">Assessment Validation</a></li><li><a href="#continuous-monitoring" class="table-of-contents__link toc-highlight">Continuous Monitoring</a></li></ul></li></ul></div></div></div></div></main></div></div></div><footer class="footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="col footer__col"><div class="footer__title">Modules</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-1-ros-nervous-system">Module 1: Robotic Nervous System</a></li><li class="footer__item"><a class="footer__link-item" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin">Module 2: Digital Twin</a></li><li class="footer__item"><a class="footer__link-item" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-3-ai-brain">Module 3: AI Robot Brain</a></li><li class="footer__item"><a class="footer__link-item" href="/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-4-vla">Module 4: Vision-Language-Action</a></li></ul></div><div class="col footer__col"><div class="footer__title">Community</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://stackoverflow.com/questions/tagged/physical-ai" target="_blank" rel="noopener noreferrer" class="footer__link-item">Stack Overflow<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a></li><li class="footer__item"><a href="https://discordapp.com/invite/physical-ai" target="_blank" rel="noopener noreferrer" class="footer__link-item">Discord<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a></li></ul></div><div class="col footer__col"><div class="footer__title">More</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-hidden="true" viewBox="0 0 24 24" class="iconExternalLink_nPIU"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"></path></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2025 Physical AI Curriculum. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>

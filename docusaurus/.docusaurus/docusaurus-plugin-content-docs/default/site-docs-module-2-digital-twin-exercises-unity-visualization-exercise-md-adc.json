@@ -1,0 +1,24 @@
+{
+  "id": "module-2-digital-twin/exercises/unity-visualization-exercise",
+  "title": "Unity Visualization Exercise",
+  "description": "Objective",
+  "source": "@site/docs/module-2-digital-twin/exercises/unity-visualization-exercise.md",
+  "sourceDirName": "module-2-digital-twin/exercises",
+  "slug": "/module-2-digital-twin/exercises/unity-visualization-exercise",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/unity-visualization-exercise",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/module-2-digital-twin/exercises/unity-visualization-exercise.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Gazebo Environment Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/gazebo-environment-exercise"
+  },
+  "next": {
+    "title": "Sensor Simulation Exercise",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/module-2-digital-twin/exercises/sensor-simulation-exercise"
+  }
+}

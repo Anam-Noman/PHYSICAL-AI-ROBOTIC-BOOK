@@ -1,0 +1,28 @@
+{
+  "id": "api-reference/index",
+  "title": "API Reference",
+  "description": "Overview",
+  "source": "@site/docs/api-reference/index.md",
+  "sourceDirName": "api-reference",
+  "slug": "/api-reference/",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/api-reference/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/api-reference/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "title": "API Reference",
+    "sidebar_position": 10
+  },
+  "sidebar": "curriculumSidebar",
+  "previous": {
+    "title": "Capstone Project Assessment Criteria",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/capstone-project/assessment-criteria"
+  },
+  "next": {
+    "title": "Testing Framework",
+    "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/testing-framework"
+  }
+}

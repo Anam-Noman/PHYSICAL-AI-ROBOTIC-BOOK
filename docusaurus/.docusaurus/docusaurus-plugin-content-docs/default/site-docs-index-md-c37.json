@@ -1,0 +1,15 @@
+{
+  "id": "index",
+  "title": "Physical AI & Humanoid Robotics Curriculum",
+  "description": "Welcome to the comprehensive 4-module curriculum focused on Physical AI and Humanoid Robotics. This curriculum is designed to take you from basic robotics concepts to advanced AI integration with humanoid robots.",
+  "source": "@site/docs/index.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/PHYSICAL-AI-ROBOTIC-BOOK/docs/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/Anam-Noman/PHYSICAL-AI-ROBOTIC-BOOK/edit/main/docs/index.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

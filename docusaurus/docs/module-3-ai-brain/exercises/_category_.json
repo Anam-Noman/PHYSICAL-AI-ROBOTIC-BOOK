@@ -1,0 +1,9 @@
+{
+  "label": "Module 3 Exercises",
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Exercises for Module 3: The AI-Robot Brain (NVIDIA Isaac™). Each exercise builds on the concepts covered in the module weeks and provides hands-on practice with AI-powered robotics."
+  }
+}
