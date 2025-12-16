@@ -1,55 +1,43 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A -> 1.0.0
+Modified principles: none
+Added sections: All principles and sections as per project requirements
+Removed sections: none
+Templates requiring updates: ✅ updated (.specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md)
+Follow-up TODOs: none
+-->
+# AI / Spec-Driven Book Creation Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Follow Specs Strictly
+Every book chapter and section must be created according to the detailed specifications provided. Deviations from the spec require explicit approval before implementation. All deliverables must satisfy the requirements outlined in the project specifications.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Ensure Technical Accuracy
+All technical content must be accurate, factually correct, and represent real tools, frameworks, and concepts. No fabricated facts or fictional tools should be introduced. Technical claims must be verifiable and based on actual technology capabilities.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Write Clearly for Developers/Students
+Content must be accessible to both developers and students. Use clear, concise language that explains concepts thoroughly. Examples should be practical and educational, with appropriate explanations for different skill levels.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Maintain Consistent Structure and Terminology
+All book chapters and sections must follow the same structural patterns and use consistent terminology throughout. Headers, formatting, and presentation styles must be uniform across the entire publication.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Docusaurus Compatibility
+All content must be authored in Markdown format compatible with Docusaurus build process. Code examples must be properly formatted and tested to ensure the Docusaurus build passes without errors.
 
-### [PRINCIPLE_6_NAME]
+### GitHub Pages Deployment Ready
+All content must be prepared for deployment to GitHub Pages. This includes proper linking, asset organization, and consideration of static site generation limitations.
 
+## Content Standards
 
-[PRINCIPLE__DESCRIPTION]
+All output must be in .md/.mdx format using Markdown syntax. Code examples must be correct, properly formatted, and include appropriate syntax highlighting. Content must maintain a professional and concise tone suitable for technical documentation.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Work follows the Spec-Driven Development approach: specifications are created first, then implementation follows according to the specification. Each book section/chapter must fully satisfy the corresponding spec before being considered complete. All content must be ready for public deployment after review and validation.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all aspects of the AI/Spec-Driven Book Creation project. All team members must adhere to these principles when contributing to the project. Amendments to this constitution require explicit approval and documentation of the changes and their rationale.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-06-13 | **Last Amended**: 2025-12-13
